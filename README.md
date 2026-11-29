@@ -9,6 +9,10 @@
 
 Modern, responsive **Vue 3** Single-Page Application for **FastAPI Shop** — combining a public e-commerce storefront, persistent shopping cart, customer personal account, purchase history, real **PayPal Sandbox** checkout return flows, and a dedicated role-protected **Admin CRM Console** within a unified minimalist monochrome design system.
 
+
+## Demo
+![https://fastapi-shop-api-ejrg.onrender.com/](https://fastapi-shop-api-ejrg.onrender.com/)
+
 ---
 
 ## Table of Contents
