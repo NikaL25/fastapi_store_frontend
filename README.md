@@ -11,7 +11,7 @@ Modern, responsive **Vue 3** Single-Page Application for **FastAPI Shop** — co
 
 
 ## Demo
-![https://fastapi-shop-api-ejrg.onrender.com/](https://fastapi-shop-api-ejrg.onrender.com/)
+!(https://fastapi-shop-api-ejrg.onrender.com/)
 
 ---
 
