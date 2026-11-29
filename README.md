@@ -11,9 +11,13 @@ Modern, responsive **Vue 3** Single-Page Application for **FastAPI Shop** — co
 
 
 ## Demo
-([https://fastapi-shop-api-ejrg.onrender.com/](https://fastapi-shop-web-8x28.onrender.com/))
-Backend github: https://github.com/NikaL25/fastapi_store_backend
-Backend deploy: https://fastapi-shop-api-ejrg.onrender.com/
+
+[Live Demo](https://fastapi-shop-web-8x28.onrender.com/)
+
+## Backend
+
+- **GitHub Repository:** [fastapi_store_backend](https://github.com/NikaL25/fastapi_store_backend)
+- **Backend API:** [https://fastapi-shop-api-ejrg.onrender.com/](https://fastapi-shop-api-ejrg.onrender.com/)
 ---
 
 ## Table of Contents
